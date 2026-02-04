@@ -20,7 +20,7 @@ export default function About() {
         </div>
         <div className="container mx-auto px-4 text-center relative z-10">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">About San Pedro City</h1>
-          <p className="text-xl text-green-100 max-w-2xl mx-auto">Laguna's Gateway to Metro Manila</p>
+          <p className="text-xl text-green-100 max-w-2xl mx-auto">Laguna&apos;s Gateway to Metro Manila</p>
         </div>
       </section>
 
@@ -39,8 +39,8 @@ export default function About() {
           <h2 className="text-4xl md:text-5xl font-bold mb-8">City Overview</h2>
           <div className="prose prose-xl max-w-none text-green-50 space-y-6">
             <p className="text-lg md:text-xl leading-relaxed">San Pedro, officially the City of San Pedro (Tagalog: Lungsod ng San Pedro), is a 3rd class component city in the province of Laguna, Philippines. According to the 2020 census, it has a population of 326,001 people. It is named after its patron saint, Peter the Apostle.</p>
-            <p className="text-lg md:text-xl leading-relaxed">San Pedro has been dubbed as "dormitory town" of Metro Manila and migrants from other provinces commuting everyday through its highly efficient road and transport system. Despite being one of the smallest political units in the entire province, with a total land area of only 24.05 km², San Pedro is the 5th most populous city (out of 6) after the cities of Calamba, Santa Rosa, Biñan and Cabuyao. The city also has the highest population density in the province of Laguna and in the whole Calabarzon region, having 14,000 people/km². As a first class municipality, it became a component city of Laguna by virtue of RA 10420 dated March 27, 2013.</p>
-            <p className="text-lg md:text-xl leading-relaxed">San Pedro is located in Region IV-A or Calabarzon. San Pedro is the boundary between Laguna and Metro Manila, so San Pedro is known as "Laguna's Gateway to Metro Manila". San Pedro shares boundaries with Metro Manila's southernmost city, Muntinlupa (North) bounded with Tunasan River, Biñan (South), Dasmariñas (West), Carmona and Gen. Mariano Alvarez (Southwest) bound with San Isidro River. Its position makes San Pedro a popular suburban residential community, where many residents commute daily to Metro Manila for work.</p>
+            <p className="text-lg md:text-xl leading-relaxed">San Pedro has been dubbed as &quot;dormitory town&quot; of Metro Manila and migrants from other provinces commuting everyday through its highly efficient road and transport system. Despite being one of the smallest political units in the entire province, with a total land area of only 24.05 km², San Pedro is the 5th most populous city (out of 6) after the cities of Calamba, Santa Rosa, Biñan and Cabuyao. The city also has the highest population density in the province of Laguna and in the whole Calabarzon region, having 14,000 people/km². As a first class municipality, it became a component city of Laguna by virtue of RA 10420 dated March 27, 2013.</p>
+            <p className="text-lg md:text-xl leading-relaxed">San Pedro is located in Region IV-A or Calabarzon. San Pedro is the boundary between Laguna and Metro Manila, so San Pedro is known as &quot;Laguna&apos;s Gateway to Metro Manila&quot;. San Pedro shares boundaries with Metro Manila&apos;s southernmost city, Muntinlupa (North) bounded with Tunasan River, Biñan (South), Dasmariñas (West), Carmona and Gen. Mariano Alvarez (Southwest) bound with San Isidro River. Its position makes San Pedro a popular suburban residential community, where many residents commute daily to Metro Manila for work.</p>
           </div>
         </div>
                 {/* Bottom Wave */}
@@ -90,7 +90,7 @@ export default function About() {
       <section className="py-12 md:py-12 bg-gray-50">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-2">Core Values</h2>
-          <p className="text-lg text-center text-gray-600 mb-8">The guiding principles that shape our city's culture, service, and leadership.</p>
+          <p className="text-lg text-center text-gray-600 mb-8">The guiding principles that shape our city&apos;s culture, service, and leadership.</p>
           <div className="grid md:grid-cols-3 gap-6 mb-12">
             {/* SAN */}
             <Card className="h-full transition-all duration-300 hover:shadow-xl hover:-translate-y-1 border border-gray-100 bg-white shadow-sm">
@@ -245,7 +245,7 @@ export default function About() {
             </div>
             <div className="prose prose-lg max-w-none text-gray-700 space-y-4">
               <p>The area where the modern city of San Pedro is found served as the native settlement of the Tagalogs centuries before Spanish contact. The Laguna de Bay and the San Isidro River gave livelihood and food to the early settlers. The Laguna Copperplate Inscription dated back to 900 AD mentioning the ancient polity of Tondo was found on Lumban, Laguna giving the idea that the area of San Pedro which some independent Ancient Barangays headed by their own Datus are settled was under the influence if not directly under the alliance network of the Lakan of Tondo.</p>
-              <p>On January 16, 1571, it was announced by Miguel López de Legazpi that a settlement called "Tabuko" which is an old Tagalog term that means "the end part of the river" be converted to an encomienda or a town under the helm of Gaspar Ramirez. A month after Miguel López de Legazpi established Manila as the capital of Spanish East Indies, Legazpi's grandson and conquistador Juan de Salcedo, while exploring the region of Laguna de Bay, founded a settlement in Biñan which was annexed as a barrio to Tabuko, a large town which also then comprised what are now the cities of San Pedro, Santa Rosa, and Cabuyao.</p>
+              <p>On January 16, 1571, it was announced by Miguel López de Legazpi that a settlement called &quot;Tabuko&quot; which is an old Tagalog term that means &quot;the end part of the river&quot; be converted to an encomienda or a town under the helm of Gaspar Ramirez. A month after Miguel López de Legazpi established Manila as the capital of Spanish East Indies, Legazpi&apos;s grandson and conquistador Juan de Salcedo, while exploring the region of Laguna de Bay, founded a settlement in Biñan which was annexed as a barrio to Tabuko, a large town which also then comprised what are now the cities of San Pedro, Santa Rosa, and Cabuyao.</p>
             </div>
           </div>
         </div>
